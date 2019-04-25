@@ -9,11 +9,11 @@ Welcome to the durak wiki!
         - CardImage
         - CardFraber
     * Logic
-        1. Step
+        - Step
             * CardStep
             * TriggerStep
-        2. Activating
-        3. Targeting
-        4. Activating
-        5. Targeting
+        - Activating
+        - Targeting
+        - Activating
+        - Targeting
 

@@ -10,7 +10,7 @@
 | Name |  | Free (-) | C001 |
 | Color |  | RGBYC (1) | C001 |
 | Rank |  | Int (0-3) |  |
-| Cost  |  | ManaCost (4) | C001 |
+| Cost  |  | Mana Cost (4) | C001 |
 | Waza ID |  | Free (4) | C001 |
 
 ## Card Waza

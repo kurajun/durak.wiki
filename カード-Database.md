@@ -5,9 +5,13 @@
 | Colmun | Explain | Format(n) | Sample |
 | :--- | :--- | :---: | :--- |
 | ID |  | Free(4) | C001 |
+| ver |  | Int(1-99) | ja | 
+| Lang |  | Free(2) | ja | 
 | Name |  | Free(-) | C001 |
-| Name |  | Free(-) | C001 |
-| Name |  | Free(-) | C001 |
+| Color |  | RGBYC(1) | C001 |
+| Rank |  | Int(0-3) |  |
+| Cost  |  | ManaCost(4) | C001 |
+| Waza ID |  | Free(4) | C001 |
 
 ## Card Waza
 | Colmun | Explain | Format(n) | Sample |

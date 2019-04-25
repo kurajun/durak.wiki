@@ -1,6 +1,17 @@
 Welcome to the durak wiki!
 
-# Card
+# Durak Playing Card
+- Overview
+- Structure
+    * Background
+    * Images
+- Unity Component
+    * Trump
+    * TrumpObject
+- Method
+    * Phase/Step
+
+# Special Card
 - Overview
 - Structure
     * Header
@@ -10,6 +21,7 @@ Welcome to the durak wiki!
 - Unity Component
     * CardObject
     * CardObjectForDurak
+    * BraveStatus
 * Database
     - CardData
     - CardWaza

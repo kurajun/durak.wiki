@@ -18,8 +18,9 @@
 | CardWaza/Target | Trump>Player>Hand>Number>1 | プレイヤーの手札トランプのうち1枚を対象とする |
 | CardWaza/Executeのif文 | if(Actor.Player.Life > 40<br>, Damage:40, Damage:20) | プレイヤーのライフが40より大きい場合は40ダメージ。<br>そうでないならば20ダメージを与える |
 
-## トリガーの起動条件 (CardWaza/Trigger)のフィルター項目の指定方法
-本項は、プログラム中はタイミングキー(TimingKey)と呼ばれる。
+## トリガーの起動条件のフィルター項目の指定方法
+トリガーの起動条件はCardWaza/Triggerに記載される。
+また、プログラム中はタイミングキー(TimingKey)と呼ばれる。
 プレイヤーや対戦相手などの何らかのアクションに応じて起動されるためである。
 
 ### ターンステップに関するタイミングキーの指定方法

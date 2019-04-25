@@ -24,15 +24,15 @@ Welcome to the durak wiki!
     - Active
     - Judge
     - Execute
-- Type
-- Skill
-    * Arts
-    * Magic
-    * Item
-    * Equip
-- Brave
-    * Brave
-    * BraveSkill
-    * BraveTrigger
+- Classification
+    - Skill
+        * Arts
+        * Magic
+        * Item
+        * Equip
+    - Brave
+        * Brave
+        * BraveSkill
+        * BraveTrigger
 - List
 

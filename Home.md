@@ -4,7 +4,8 @@ Welcome to the durak wiki!
 - List
 - Method
     * Database
-        * CardData
-        * CardData
-        * CardData
+        - CardData
+        - CardWaza
+        * CardImage
+        * CardFraber
     * Database

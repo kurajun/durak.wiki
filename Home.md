@@ -14,6 +14,15 @@ Welcome to the durak wiki!
             * TriggerStep
         - Activating
         - Targeting
-        - Activating
-        - Targeting
-
+        - Active
+        - Judge
+        - Execute
+- Skill
+    * Arts
+    * Magic
+    * Item
+    * Equip
+- Brave
+    * Brave
+    * BraveSkill
+    * BraveTrigger

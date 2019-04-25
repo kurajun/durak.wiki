@@ -6,6 +6,14 @@ Welcome to the durak wiki!
     * Database
         - CardData
         - CardWaza
-        * CardImage
-        * CardFraber
-    * Database
+        - CardImage
+        - CardFraber
+    * Logic
+        0. Step
+            * CardStep
+            * TriggerStep
+        1. Activating
+        2. Targeting
+        3. Activating
+        4. Targeting
+

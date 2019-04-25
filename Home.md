@@ -1,7 +1,7 @@
 Welcome to the durak wiki!
 
 # Card
- - List
- - Method
-  - Database
+- List
+- Method
+    * Database
  --- CardData

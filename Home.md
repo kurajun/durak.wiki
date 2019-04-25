@@ -4,4 +4,4 @@ Welcome to the durak wiki!
 - List
 - Method
     * Database
- --- CardData
+        # CardData

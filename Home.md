@@ -1,5 +1,5 @@
 Welcome to the durak wiki!
-
+====================================
 # Durak Playing Card
 - Overview
 - Structure

@@ -1,6 +1,6 @@
 if文は現状、CardWaza/CostとTriggerとExecuteに記載される可能性がある。<br>
 CardWaza/Targetについても当初記載予定があったが、実装が困難なため検討中。<br>
-~~条件を表す項目は、CardWaza/Targetと同様のオブジェクト毎のターゲットキー(TargetKey)と呼ばれるEnumを用いる。~~<br>
+条件を表す項目は、CardWaza/Targetと同様のオブジェクト毎のターゲットキー(TargetKey)と呼ばれるEnumを用いる。<br>
 
 `.`をセパレータとし、分類1.分類2.分類3...という形式をとる。<br>
 `どのオブジェクトが . 誰の . どこ . 具体的に . 何件` の順になるため、<br>

@@ -16,11 +16,11 @@ CardWaza/Targetについても当初記載予定があったが、実装が困�
 
 ## 適用先
 
-| Table | Colmun | Cast Timing | Trigger Timing |
-| :---: | :---: | :---: | :---: |
-| CardData | Cost | Yes | - |
-| CardWaza | Trigger | - | Yes |
-| CardWaza | Exec | Yes | Yes |
+| Table | Colmun | Cast Timing | Trigger Timing | Program Method | 
+| :---: | :---: | :---: | :---: | :--- |
+| CardData | Cost | Yes | - | **CARDSTEP.CHECK** > CheckCardWazaSetting |
+| CardWaza | Trigger | - | Yes |  |
+| CardWaza | Exec | Yes | Yes | **CARDSTEP.CHECK** > CheckCardWazaSetting<br>**TRIGGERSTEP.CHECK_TRIGGER** > CheckExecutableBraveTrigger > GetExecutableBraveTriggerIndex |
 
 ## 処理概要
 初期処理として、最上位の分類に応じた全てのオブジェクトを取得する。<br>
